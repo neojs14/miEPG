@@ -21,6 +21,9 @@ jobs:
     - name: Ejecutar script
       run: .github/workflows/EPG_script.sh
 
+    - name: Añadir equivalencias Xtream al XMLTV
+      run: python3 .github/workflows/add_xtream_aliases.py miEPG.xml equivalencias-xtream.tsv
+
     - name: Configurar identidad de Git
       run: |
         git config user.name "GitHub Actions"
